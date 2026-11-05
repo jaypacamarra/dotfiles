@@ -182,6 +182,21 @@ require("lazy").setup({
   },
 
   {
+	  "nvim-treesitter/nvim-treesitter",
+	  build = ":TSUpdate",
+	  branch = "master",
+	  config = function()
+		  require("nvim-treesitter.configs").setup({
+			  ensure_installed = { "c", "cpp", "lua", "cmake" },
+			  highlight = {
+				  enable = true,
+				  additional_vim_regex_highlighting = false,
+			  },
+		  })
+	  end,
+  },
+
+  {
     "nvim-neo-tree/neo-tree.nvim",
     branch = "v3.x",
     dependencies = {

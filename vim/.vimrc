@@ -78,14 +78,6 @@ endtry
 " turn off bell
 set belloff=all
 
-" VIM plug
-" Plugin section
-call plug#begin('~/.vim/plugged')
-
-Plug 'octol/vim-cpp-enhanced-highlight'
-
-call plug#end()
-
 " ===================================================
 " 		  DISABLED SETTINGS
 " ===================================================

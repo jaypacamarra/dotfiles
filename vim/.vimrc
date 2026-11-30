@@ -69,11 +69,7 @@ set t_Co=256
 set termguicolors  " Disable true colors in tmux
 
 " Set colorscheme
-try 
-	colorscheme catppuccin_mocha
-catch
-	colorscheme retrobox
-endtry
+colorscheme torte
 
 " turn off bell
 set belloff=all

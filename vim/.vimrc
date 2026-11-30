@@ -71,5 +71,13 @@ set termguicolors  " Disable true colors in tmux
 " Set colorscheme
 colorscheme torte
 
+" netrw
+let g:netrw_keepdir = 1
+
+set swapfile
+autocmd SwapExists * let v:swapchoice = 'e'
+
+set listchars=tab:>-,trail:~,nbsp:+
+
 " turn off bell
 set belloff=all
